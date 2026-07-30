@@ -1,0 +1,13 @@
+# Node dependencies
+node_modules/
+backend/node_modules/
+dist/
+
+# Environment files
+.env
+
+# Logs
+npm-debug.log*
+.vite.log
+.vite.log
+.vite.log
